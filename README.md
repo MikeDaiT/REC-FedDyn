@@ -114,10 +114,7 @@ runs can have different runtimes and small numerical differences.
 
 ## Citation
 
-If this code supports a paper, add its citation and BibTeX entry here before
-the repository is made public.
-
-[Paper page]()
+[Paper page](https://arxiv.org/abs/2611.04448)
 
 <!-- Insert the public paper URL in the empty parentheses above. -->
 
