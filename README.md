@@ -101,17 +101,6 @@ record the package, Python, and CUDA versions used for the reported runs. GPU
 use is optional in scripts that expose a `--device` argument, but CPU and GPU
 runs can have different runtimes and small numerical differences.
 
-## Reproducibility notes
-
-- Random seeds and main experiment constants are defined near the top of each
-  script.
-- Result directories may contain resumable checkpoints. Do not combine
-  checkpoints produced with different data partitions or parameter settings.
-- The checked-in result folders are selected artifacts, not substitutes for
-  the original datasets.
-- Before publishing, verify that no raw data, private paths, credentials, or
-  large temporary checkpoints are tracked by Git.
-
 ## Citation
 
 [Paper page](https://arxiv.org/abs/2611.04448)
